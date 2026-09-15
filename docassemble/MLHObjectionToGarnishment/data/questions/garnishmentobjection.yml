@@ -1299,3 +1299,28 @@ attachment:
         ${ garnishees[0].address.line_one() }
         ${ garnishees[0].address.line_two() }
 ---
+# for testing out design
+id: DownloadScreen
+event: MLH_download
+question: |
+  You finished creating your ${ MLH_form_type }. Well done!
+subquestion: |
+  ## What's next?
+  
+  1. Download or email the forms to yourself using the buttons below.
+  2. Review your forms. If you need to make changes, tap ${ action_button_html(url_action('review_full'), label='✎ Review / Edit', color='info') }
+  2. File your forms with the court. Read the [Instructions](https://michiganlegalhelp.org/node/613/) to learn how.
+  3. Once you have filed, use the [Instructions](https://michiganlegalhelp.org/node/613/) to learn about next steps.
+
+  ${ optional_download_message }
+    
+  ## Get your ${ MLH_form_type }
+  
+  ${ al_user_bundle.download_list_html() }
+
+  ${ al_user_bundle.send_button_html(show_editable_checkbox=False) }
+  
+  ## Take our quick survey!
+  Answer below or [open the survey in a new tab](${ survey_link_url_only }).
+  ${ survey_embed_script }
+progress: 100

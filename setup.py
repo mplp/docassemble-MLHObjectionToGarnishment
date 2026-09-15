@@ -46,7 +46,7 @@ def find_package_data(where='.', package='', exclude=standard_exclude, exclude_d
 setup(name='docassemble.MLHObjectionToGarnishment',
       version='1.0.2',
       description=('A Docassemble tool to create forms to object to garnishment in Michigan.'),
-      long_description='# docassemble.MLHObjectionToGarnishment\r\n\r\nA Docassemble tool to create forms to object to garnishment in Michigan.\r\n\r\n## Authors:\r\nMichigan Legal Help\r\nLemma Legal\r\n\r\n## Changelog:\r\n* 8/11/26  1.0.1 replace datatype: date with ThreePartsDate; delete duplicate code\r\n* 6/22/26  1.0.0 initial launch',
+      long_description='# docassemble.MLHObjectionToGarnishment\r\n\r\nA Docassemble tool to create forms to object to garnishment in Michigan.\r\n\r\n## Authors:\r\nMichigan Legal Help\r\nLemma Legal\r\n\r\n## Changelog:\r\n* 8/28/26  1.0.2 Delete unused code using variable issue_date\r\n* 8/11/26  1.0.1 replace datatype: date with ThreePartsDate; delete duplicate code\r\n* 6/22/26  1.0.0 initial launch',
       long_description_content_type='text/markdown',
       author='Emily Miller',
       author_email='ekressmiller@lsscm.org',
