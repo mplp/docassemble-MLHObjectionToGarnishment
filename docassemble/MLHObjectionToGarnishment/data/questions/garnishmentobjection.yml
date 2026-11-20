@@ -3,6 +3,10 @@ include:
   - docassemble.mlhframework:mlh_interview_framework.yml
   - review.yml
 ---
+features:
+  question back button: False
+  navigation back button: True
+---
 metadata:
   title: |
     Objection to Garnishment
