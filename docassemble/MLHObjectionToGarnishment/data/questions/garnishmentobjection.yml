@@ -30,8 +30,17 @@ code: |
 ---
 features:
   labels above fields: True
+  question back button: True
+  navigation back button: False
+  css:
+    - style.css
   javascript:
     - survey_monkey_script.js
+    - undo.js
+---
+default screen parts:
+  pre: |
+    <div id="undo-btn-slot"></div>
 ---
 code: |
   al_form_type = "existing_case"

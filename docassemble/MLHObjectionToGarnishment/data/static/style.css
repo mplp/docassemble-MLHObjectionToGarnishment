@@ -1,0 +1,186 @@
+#undo-btn-slot:empty {
+  display: none;
+}
+
+#undo-btn-slot {
+  margin-bottom: 0.25rem;
+}
+
+#undo-btn-slot .undo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0.25rem 0.5rem;
+  font: inherit;
+  font-weight: 600;
+  color: var(--bs-link-color, #005a7c);
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+#undo-btn-slot .undo-btn:hover {
+  color: var(--bs-link-hover-color, #003d55);
+}
+
+#undo-btn-slot .undo-btn:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
+
+.undo-btn-icon {
+  width: 1.25em;
+  height: 1.25em;
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* TEMP OPTIONS FOR MLH */
+#undo-btn-slot:is([data-undo-style="b"], [data-undo-style="d"], [data-undo-style="e"]) {
+  margin-top: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+#undo-btn-slot[data-undo-style="b"] {
+  --undo-fill: #005a7c;
+  --undo-hover-fill: #003d55;
+}
+
+#undo-btn-slot[data-undo-style="d"] {
+  --undo-fill: var(--bs-primary, #005a7c);
+  --undo-hover-fill: #003d55;
+}
+
+#undo-btn-slot[data-undo-style="e"] {
+  --undo-fill: #e5e7eb;
+  --undo-hover-fill: #d1d5db;
+  --undo-ink: #252c34;
+  --undo-border: #737b87;
+}
+
+#undo-btn-slot:is([data-undo-style="b"], [data-undo-style="d"], [data-undo-style="e"]) .undo-btn {
+  padding: 0.5rem 1rem;
+  color: var(--undo-ink, #fff);
+  background: var(--undo-fill);
+  border: 2px solid var(--undo-border, var(--undo-fill));
+  border-radius: 0.5rem;
+  text-decoration: none;
+}
+
+#undo-btn-slot[data-undo-style="d"] .undo-btn {
+  padding: 0.375rem 0.75rem;
+  border-width: var(--bs-border-width, 1px);
+  border-radius: var(--bs-border-radius, 0.375rem);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+#undo-btn-slot:is([data-undo-style="b"], [data-undo-style="d"], [data-undo-style="e"]) .undo-btn:hover {
+  color: var(--undo-ink, #fff);
+  background: var(--undo-hover-fill);
+  border-color: var(--undo-border, var(--undo-hover-fill));
+}
+
+#undo-btn-slot:is([data-undo-style="b"], [data-undo-style="d"], [data-undo-style="e"]) .undo-btn:focus-visible {
+  outline-color: var(--bs-link-color, #005a7c);
+}
+
+#undo-btn-slot[data-undo-style="c"] {
+  margin-top: 0.25rem;
+  margin-bottom: 0;
+}
+
+#undo-btn-slot[data-undo-style="c"] .undo-btn {
+  gap: 0.3rem;
+  padding: 0.125rem 0.25rem;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+#undo-btn-slot[data-undo-style="c"] .undo-btn:hover {
+  text-decoration: underline;
+}
+
+#undo-btn-slot[data-undo-style="c"] .undo-btn-icon {
+  width: 1em;
+  height: 1em;
+}
+
+#daquestion.undo-btn-compact #daform {
+  margin-top: 0;
+}
+
+#daquestion.undo-btn-compact #daform .da-page-header {
+  margin-top: 0.25rem;
+}
+
+/* Comparison controls are inserted only on localhost, outside the answer form. */
+#undo-btn-slot[data-undo-icon="fontawesome"] .undo-btn-icon,
+#undo-btn-slot[data-undo-icon="original"] .undo-btn-fa {
+  display: none;
+}
+
+#undo-btn-slot .undo-btn-fa {
+  line-height: 1;
+  flex: none;
+}
+
+body.undo-btn-preview-active {
+  padding-bottom: 11rem;
+}
+
+#undo-btn-preview {
+  position: fixed;
+  z-index: 1040;
+  right: 1rem;
+  bottom: 1rem;
+  max-width: calc(100vw - 2rem);
+  padding: 0.65rem 0.9rem;
+  color: var(--bs-body-color, #222);
+  background: var(--bs-body-bg, #fff);
+  border: 1px solid var(--bs-border-color, #ccd5da);
+  border-radius: 0.65rem;
+  box-shadow: 0 3px 16px #0002;
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+#undo-btn-preview label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-weight: 600;
+}
+
+#undo-btn-preview > div + div {
+  margin-top: 0.6rem;
+}
+
+#undo-btn-preview select {
+  max-width: 100%;
+  min-height: 44px;
+  padding: 0.35rem 0.6rem;
+  color: inherit;
+  background: inherit;
+  border: 1px solid var(--bs-border-color, #aab8c0);
+  border-radius: 0.3rem;
+  font: inherit;
+}
+
+#undo-btn-preview select:focus-visible {
+  outline: 3px solid var(--bs-link-color, #005a7c);
+  outline-offset: 2px;
+}
+
+@media print {
+  #undo-btn-preview { display: none; }
+  body.undo-btn-preview-active { padding-bottom: 0; }
+}
